@@ -104,4 +104,7 @@ npm run dev
 
 ## 📝 License
 
-This project is licensed under the MIT License. Feel free to use, fork, or modify for educational purposes.
+No license file is currently included.
+
+If you plan to publish this project, add a LICENSE file and update this section.
+Feel free to use, fork, or modify for educational purposes.
